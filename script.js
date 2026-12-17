@@ -181,7 +181,7 @@ const album = {
     tracks: [
         {
             number: "01",
-            title: "나를 피워줘",
+            title: "너라는 계절",
             description: "국악 퓨전 댄스곡",
             isTitle: true
         },
@@ -202,7 +202,7 @@ const album = {
 // 앨범 내 수록 여부와 트랙 순서는 확정 후 수정
 
 const song = {
-    title: "나를 피워줘",
+    title: "너라는 계절",
     audio: "audio/bloom-me.mp3",
     lyrics: `
 [가야금SOLO-윤성하]
@@ -941,7 +941,7 @@ function renderAlbum() {
 
         ${infoBox(
             "입춘",
-            "立春",
+            "立春, Ipchun",
             "입춘.png",
             [
                 ["아티스트",
@@ -950,7 +950,7 @@ function renderAlbum() {
                 ["발매 예정일", album.release],
                 ["장르", "K-pop, 국악 퓨전"],
                 ["수록곡", "3곡 예정"],
-                ["타이틀곡", "나를 피워줘"]
+                ["타이틀곡", "너라는 계절"]
             ]
         )}
 
@@ -1012,7 +1012,7 @@ function renderAlbum() {
         ${section("song", "곡 소개", `
 
             <h3 id="bloom-me">
-                나를 피워줘
+                너라는 계절
                 <span class="title-track">TITLE</span>
             </h3>
 
@@ -1022,8 +1022,8 @@ function renderAlbum() {
             </p>
 
             <p>
-                꽃이 피어나는 과정을 통해 성장과 관계,
-                새로운 시작을 표현한 곡이다.
+                새로운 인연을 마주하는 설렘과 그로 인해 변화하는 일상을 계절에 빗대어 표현한 곡이다.
+                 가사 속 '너'는 사랑하는 사람과 팬 모두를 의미할 수 있으며, 듣는 이에게 다양한 해석의 여지를 남긴다.
             </p>
 
             <p><strong>음원</strong></p>
@@ -1037,7 +1037,7 @@ function renderAlbum() {
 
             <details>
                 <summary>
-                    나를 피워줘 가사 [ 펼치기 · 접기 ]
+                    너라는 계절 가사 [ 펼치기 · 접기 ]
                 </summary>
 
                 <div class="lyrics">${song.lyrics}</div>
@@ -1086,13 +1086,11 @@ function renderAlbum() {
         ${section("trivia", "여담", `
             <ul>
                 <li>
-                    앨범명은 봄의 시작을 의미하는
-                    절기인 입춘에서 유래하였다.
+                    앨범명은 봄의 시작을 의미하는 절기인 입춘에서 유래하였다.
                 </li>
 
                 <li>
-                    발매 예정일 역시 입춘인
-                    2월 4일로 설정되어 있다.
+                    발매 예정일 역시 2027년 입춘인 2월 4일로 설정되어 있다.
                 </li>
             </ul>
         `)}
