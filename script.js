@@ -1071,14 +1071,26 @@ function renderAlbum() {
         `)}
 
 
-        ${section("concept-photo", "무대 사진", `
-            <p class="ai-notice">
-                ※ AI 이미지 생성 도구의 기술적 한계로 인해 멤버들의 프로필 사진과 콘셉트 및 무대 사진 간 얼굴 생김새에 다소 차이가 있을 수 있습니다.
+        ${section("concept-photo", "데뷔 무대", `
+
+            <h3 id="stage-design">음악방송 무대 디자인</h3>
+
+            <div class="backstage-gallery">
+                ${photo("stage/stage_1.jpg", "음악방송 무대 디자인 1")}
+                ${photo("stage/stage_2.jpg", "음악방송 무대 디자인 2")}
+            </div>
+
+            <h3 id="backstage">백스테이지 사진</h3>
+
+            <p>
+                ※ AI 이미지 생성 도구의 기술적 한계로 인해
+                멤버들의 프로필 사진과 콘셉트 및 무대 사진 간
+                얼굴 생김새에 다소 차이가 있을 수 있습니다.
             </p>
 
             <div class="backstage-gallery">
-                ${photo("backstage/backstage_1.png", "백스테이지 사진 1")}
-                ${photo("backstage/backstage_2.png", "백스테이지 사진 2")}
+                ${photo("backstage/backstage_1.jpg", "백스테이지 사진 1")}
+                ${photo("backstage/backstage_2.jpg", "백스테이지 사진 2")}
             </div>
 
         `)}
