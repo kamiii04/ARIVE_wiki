@@ -16,9 +16,9 @@ const members = [
         height: "180cm",
         mbti: "ISTP",
         school: "국립국악고등학교",
-        major: "거문고",
+        major: "가야금",
         position: "리드보컬",
-        specialty: "가야금, 일렉기타",
+        specialty: "거문고, 일렉기타",
         trivia: []
     },
     {
@@ -166,7 +166,7 @@ const group = {
     leader: "유희재",
     fandom: "REVIVE",
     genre: "K-pop, 국악 퓨전, Dance-pop",
-    company: "미정"
+    company: "NH Music"
 };
 
 
@@ -181,18 +181,19 @@ const album = {
     tracks: [
         {
             number: "01",
-            title: "미정",
-            description: "국악 퓨전 타이틀곡"
+            title: "나를 피워줘",
+            description: "국악 퓨전 댄스곡",
+            isTitle: true
         },
         {
             number: "02",
-            title: "미정",
-            description: "K-pop 수록곡"
+            title: "NEW OLD",
+            description: "국악 퓨전 힙합"
         },
         {
             number: "03",
             title: "미정",
-            description: "국악 중심 수록곡"
+            description: "K-pop"
         }
     ]
 };
@@ -202,7 +203,7 @@ const album = {
 
 const song = {
     title: "나를 피워줘",
-    audio: "",
+    audio: "audio/bloom-me.mp3",
     lyrics: `오, 오
 나를 피워줘
 
@@ -264,6 +265,98 @@ const song = {
 나로 피어난 너`
 };
 
+// NEW OLD 음원 및 가사
+
+const newOld = {
+    title: "NEW OLD",
+    audio: "audio/new-old.mp3",
+    lyrics: `낯선 발자국, 익숙한 울림
+잠든 줄 알았던 소리가 깨어
+누가 정했어, 끝난 이야기?
+우린 첫 장을 다시 써 내려가
+(얼쑤—)
+
+발자국 없는 길 위에 발을 놔
+지도 따윈 없어, 직접 그려 봐
+오래된 결 위에 새로운 색을 칠해
+시간은 흘러도 본질은 안 변해
+복사된 유행엔 관심이 없어
+우린 우리 방식으로 판을 뒤집어
+낡았다는 말은 너무 쉬워
+제대로 본 적 없잖아, 우리의 것을
+
+뿌리는 깊게, 시선은 위로
+과거를 딛고 올라가는 발걸음
+어제의 것이 오늘을 입고
+내일의 기준이 되는 순간
+
+들어 봐, 저 깊은 울림
+잠들었던 심장이 뛰지
+다른 길을 걷는 게 아냐
+우리가 길을 만드는 거야
+
+새로워, 새로워
+본 적 없는 이 울림
+우리의 것으로
+세상을 흔들어
+누가 뭐래도 우린 우리로
+시작부터 달라, 처음부터
+OLD SOUL, NEW WAVE
+우리가 새로운 기준이 돼
+어허— 얼쑤
+판을 벌여, 지금부터
+어허— 좋다
+이게 바로 우리의 소리
+
+NEW OLD NEW OLD
+지나온 시간을 넘어
+NEW OLD NEW OLD
+지나온 시간을 넘어
+
+낯선 조합, 근데 어딘가 익숙해
+처음 듣는데 왜 자꾸 귀에 익네
+검은 먹 위에 번지는 neon
+옛 선율 위로 올라타, we go
+누군가의 뒤를 밟을 생각 없어
+유행의 끝을 쫓을 이유도 없어
+우리가 걸으면 그게 곧 trend
+시작과 끝을 우리가 정해
+북소리 한 번에 공기가 바뀌어
+장구의 리듬에 고개가 움직여
+거문고 한 줄에 시선을 붙들어
+설명은 됐어, 그냥 느껴 봐
+
+아니리처럼 낮게, 들어 보소
+묵은 것이 어찌 낡은 것이오
+천 번을 지나도 빛을 잃지 않는
+우리의 소리, 다시 피어나네
+
+얼씨구— 좋다!
+이 판의 주인은 바로 우리다!
+
+새로워, 새로워
+본 적 없는 이 울림
+우리의 것으로
+세상을 흔들어
+누가 뭐래도 우린 우리로
+시작부터 달라, 처음부터
+OLD SOUL, NEW WAVE
+우리가 새로운 기준이 돼
+어허— 얼쑤
+판을 벌여, 지금부터
+어허— 좋다
+이게 바로 우리의 소리
+
+NEW OLD NEW OLD
+이게 바로 우리의 소리
+NEW OLD
+이게 바로 우리의 소리
+
+낡은 게 아냐, 깊어진 거야
+끝난 게 아냐, 시작인 거야
+우리가 가는 곳이 길이 돼
+NEW OLD.`
+};
 
 // 4. 공통 경로 설정
 
@@ -547,7 +640,7 @@ function renderHome() {
             <h3 id="music-instruments">악기 구성</h3>
 
             <p>
-                거문고, 북, 장구 등 한국 전통 악기와
+                가야금, 북, 장구 등 한국 전통 악기와
                 신시사이저, 전자 드럼, 멜로딕 베이스 등
                 현대적인 악기를 함께 활용한다.
                 전통 악기는 단순한 배경음이 아닌
@@ -557,9 +650,7 @@ function renderHome() {
             <h3 id="music-vocal">보컬</h3>
 
             <p>
-                맑고 풋풋한 남성 보컬을 중심으로
-                판소리의 표현 방식과 시김새 등
-                한국 전통 창법을 자연스럽게 접목한다.
+                맑고 풋풋한 보컬을 중심으로 판소리의 표현 방식과 시김새 등 한국 전통 창법을 자연스럽게 접목한다.
             </p>
 
             <h3 id="music-performance">퍼포먼스</h3>
@@ -578,9 +669,7 @@ function renderHome() {
             </p>
 
             <p>
-                전통 한복을 현대적인 패션으로 재해석한
-                퓨전한복을 활용하며, 흰색과 연하늘색을
-                중심으로 맑고 서정적인 이미지를 표현한다.
+                특정 의상이나 스타일에 국한되지 않고, 음악의 장르와 앨범의 콘셉트에 따라 한국적인 요소를 적절히 접목한다. 전통 한복의 실루엣, 전통 문양, 색감, 장신구 등을 현대적인 패션과 조화롭게 결합하며, 의상뿐만 아니라 안무, 무대 연출, 앨범 디자인 등 다양한 시각적 요소를 통해 한국 전통문화의 아름다움을 현대적으로 재해석한다.
             </p>
         `)}
 
@@ -786,7 +875,7 @@ function renderAlbum() {
                 ["발매 예정일", album.release],
                 ["장르", "K-pop, 국악 퓨전"],
                 ["수록곡", "3곡 예정"],
-                ["타이틀곡", "미정"]
+                ["타이틀곡", "나를 피워줘"]
             ]
         )}
 
@@ -830,7 +919,12 @@ function renderAlbum() {
                     ${album.tracks.map(track => `
                         <tr>
                             <td>${track.number}</td>
-                            <td>${track.title}</td>
+                            <td>
+                                ${track.title}
+                                ${track.isTitle
+                                    ? '<span class="title-track">TITLE</span>'
+                                    : ""}
+                            </td>
                             <td>${track.description}</td>
                         </tr>
                     `).join("")}
@@ -839,42 +933,76 @@ function renderAlbum() {
             </table>
         `)}
 
-        ${section("song", "제작 중인 곡", `
-            <h3 id="bloom-me">나를 피워줘</h3>
+        
+        ${section("song", "곡 소개", `
+
+            <h3 id="bloom-me">
+                나를 피워줘
+                <span class="title-track">TITLE</span>
+            </h3>
 
             <p>
-                거문고, 북, 장구를 활용한
-                120 BPM의 청량한 국악 퓨전 댄스 팝.
+                가야금, 북, 장구를 활용한 120 BPM의
+                청량한 국악 퓨전 댄스 팝.
             </p>
 
             <p>
-                꽃이 피어나는 과정을 통해
-                성장과 관계, 새로운 시작을 표현한 곡이다.
+                꽃이 피어나는 과정을 통해 성장과 관계,
+                새로운 시작을 표현한 곡이다.
             </p>
 
-            <h3 id="song-audio">음원</h3>
+            <p><strong>음원</strong></p>
 
-            ${song.audio
-                ? `<audio controls preload="metadata">
-                    <source
-                        src="${root}${song.audio}"
-                        type="audio/mpeg">
-                    브라우저가 오디오 재생을 지원하지 않습니다.
-                   </audio>`
-                : "<p>음원 공개 예정.</p>"
-            }
-
-            <h3 id="song-lyrics">가사</h3>
+            <audio controls preload="metadata">
+                <source
+                    src="${root}${song.audio}"
+                    type="audio/mpeg">
+                브라우저가 오디오 재생을 지원하지 않습니다.
+            </audio>
 
             <details>
-                <summary>가사 [ 펼치기 · 접기 ]</summary>
+                <summary>
+                    나를 피워줘 가사 [ 펼치기 · 접기 ]
+                </summary>
 
                 <div class="lyrics">${song.lyrics}</div>
             </details>
+
+
+            <h3 id="new-old">NEW OLD</h3>
+
+            <p>
+                한국 전통음악의 요소와 현대적인 힙합을
+                결합한 국악 퓨전 힙합곡이다.
+            </p>
+
+            <p><strong>음원</strong></p>
+
+            <audio controls preload="metadata">
+                <source
+                    src="${root}${newOld.audio}"
+                    type="audio/mpeg">
+                브라우저가 오디오 재생을 지원하지 않습니다.
+            </audio>
+
+            <details>
+                <summary>
+                    NEW OLD 가사 [ 펼치기 · 접기 ]
+                </summary>
+
+                <div class="lyrics">${newOld.lyrics}</div>
+            </details>
+
         `)}
 
-        ${section("concept-photo", "콘셉트 포토", `
-            <p>콘셉트 포토 공개 예정.</p>
+
+        ${section("concept-photo", "무대 백스테이지 사진", `
+
+            <div class="backstage-gallery">
+                ${photo("backstage/backstage_1.jpg", "백스테이지 사진 1")}
+                ${photo("backstage/backstage_2.jpg", "백스테이지 사진 2")}
+            </div>
+
         `)}
 
         ${section("trivia", "여담", `
@@ -941,7 +1069,7 @@ document.getElementById("app").innerHTML = `
 
     <footer>
     ARIVE WIKI © 2026<br>
-    Virtual Idol Project Archive<br>
+    Fictional Idol Project Archive<br>
 
     Designed and developed by So Nahyeon<br>
     School of Computer Science and Engineering,
@@ -956,7 +1084,7 @@ document.getElementById("app").innerHTML = `
     Created as part of Project 3: Making a K-pop Artist,
     for the course Understanding Korean Popular Culture.<br>
 
-    This is an independent virtual idol project
+    This is an independent fictional idol project
     and is not affiliated with Namuwiki.
     </footer>
 
