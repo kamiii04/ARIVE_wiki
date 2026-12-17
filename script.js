@@ -1076,8 +1076,8 @@ function renderAlbum() {
             <h3 id="stage-design">음악방송 무대 디자인</h3>
 
             <div class="backstage-gallery">
-                ${photo("stage/stage_1.jpg", "음악방송 무대 디자인 1")}
-                ${photo("stage/stage_2.jpg", "음악방송 무대 디자인 2")}
+                ${photo("stage/stage_1.png", "음악방송 무대 디자인 1")}
+                ${photo("stage/stage_2.png", "음악방송 무대 디자인 2")}
             </div>
 
             <h3 id="backstage">백스테이지 사진</h3>
@@ -1089,8 +1089,8 @@ function renderAlbum() {
             </p>
 
             <div class="backstage-gallery">
-                ${photo("backstage/backstage_1.jpg", "백스테이지 사진 1")}
-                ${photo("backstage/backstage_2.jpg", "백스테이지 사진 2")}
+                ${photo("backstage/backstage_1.png", "백스테이지 사진 1")}
+                ${photo("backstage/backstage_2.png", "백스테이지 사진 2")}
             </div>
 
         `)}
