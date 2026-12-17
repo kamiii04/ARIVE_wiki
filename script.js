@@ -502,6 +502,10 @@ function renderHome() {
         <div class="clear"></div>
 
         ${section("members", "멤버", `
+            <p class="member-guide">
+                ※ 멤버의 이름 또는 사진을 클릭하면 해당 멤버의 개인 문서로 이동합니다.
+            </p>
+
             ${renderMemberGrid()}
 
             <h3 id="member-positions">포지션</h3>
