@@ -1,0 +1,507 @@
+
+/* =========================
+   ARIVE WIKI - 공통 디자인
+   ========================= */
+
+:root {
+    --wiki: #008275;
+    --sky: #a9cce8;
+    --sky-light: #eaf3fb;
+    --navy: #3d6585;
+    --background: #f5f5f5;
+    --paper: #ffffff;
+    --text: #252525;
+    --border: #cccccc;
+    --link: #0275b8;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font-family: "Pretendard", "Malgun Gothic", sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+a {
+    color: var(--link);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+button, input {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* 상단 메뉴 */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--wiki);
+    color: white;
+    padding: 10px 24px;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: white;
+    font-size: 23px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    font-size: 14px;
+}
+
+
+/* 문서 레이아웃 */
+
+.layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 225px;
+    gap: 16px;
+    max-width: 1350px;
+    margin: 22px auto;
+    padding: 0 16px;
+    align-items: start;
+}
+
+.document {
+    min-width: 0;
+    min-height: 80vh;
+    background: var(--paper);
+    border: 1px solid var(--border);
+    padding: 30px;
+}
+
+.document-title {
+    font-size: 40px;
+    line-height: 1.3;
+    margin: 0 0 15px;
+    overflow-wrap: anywhere;
+}
+
+.category {
+    border: 1px solid var(--border);
+    padding: 6px 12px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.notice {
+    border: 1px solid var(--border);
+    padding: 12px;
+    font-size: 14px;
+    text-align: center;
+    margin: 15px 0 25px;
+}
+
+/* 사이드바 */
+
+.sidebar {
+    background: var(--paper);
+    border: 1px solid var(--border);
+    padding: 15px;
+    position: sticky;
+    top: 80px;
+}
+
+.sidebar h3 {
+    margin: 0 0 10px;
+    border-bottom: 1px solid var(--border);
+    font-size: 17px;
+    padding-bottom: 8px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 5px 0;
+    font-size: 14px;
+}
+
+.sidebar hr {
+    border: 0;
+    border-top: 1px solid var(--border);
+    margin: 15px 0;
+}
+
+/* 문서 목차 */
+
+.toc {
+    display: table;
+    min-width: 205px;
+    border: 1px solid var(--border);
+    padding: 15px 22px;
+    margin: 0 0 25px;
+}
+
+.toc-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.toc a {
+    display: block;
+    font-size: 14px;
+}
+
+.toc a.sub {
+    padding-left: 18px;
+}
+
+/* 프로필 표 */
+
+.infobox {
+    float: right;
+    width: 390px;
+    max-width: 100%;
+    margin: 0 0 24px 24px;
+    border: 2px solid var(--sky);
+    border-collapse: collapse;
+    table-layout: fixed;
+    font-size: 14px;
+}
+
+.infobox th,
+.infobox td {
+    border: 1px solid var(--sky);
+    padding: 8px 12px;
+    overflow-wrap: anywhere;
+}
+
+.infobox th {
+    width: 95px;
+    background: var(--sky-light);
+    color: var(--text);
+    text-align: center;
+}
+
+.infobox .infobox-title {
+    background: var(--sky);
+    color: #214664;
+    font-size: 25px;
+    padding: 15px;
+}
+
+.infobox-title small {
+    display: block;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.infobox .image-cell {
+    padding: 0;
+}
+
+.photo-frame {
+    background: var(--sky-light);
+}
+
+.photo-frame img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.photo-placeholder {
+    padding: 55px 10px;
+    text-align: center;
+    color: var(--navy);
+}
+
+.clear {
+    clear: both;
+}
+
+/* 문서 제목 및 문단 */
+
+h2 {
+    font-size: 25px;
+    border-bottom: 1px solid var(--border);
+    margin: 35px 0 15px;
+    padding-bottom: 7px;
+}
+
+h3 {
+    font-size: 19px;
+    margin: 24px 0 10px;
+}
+
+.section-number {
+    color: var(--link);
+    margin-right: 6px;
+}
+
+.collapse-button {
+    float: right;
+    border: 0;
+    background: transparent;
+    color: var(--text);
+    font-size: 17px;
+    padding: 3px 8px;
+}
+
+section p {
+    margin: 10px 0;
+}
+
+/* 멤버 카드 */
+
+.member-banner {
+    background: var(--sky);
+    color: #214664;
+    padding: 10px;
+    font-size: 22px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.member-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 6px;
+    background: var(--sky-light);
+    border: 1px solid var(--sky);
+    padding: 8px;
+}
+
+.member-card {
+    text-align: center;
+    background: var(--paper);
+    border: 1px solid var(--sky);
+    overflow: hidden;
+}
+
+.member-card img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+}
+
+.member-card a {
+    display: block;
+}
+
+.member-name {
+    padding: 6px;
+    font-weight: bold;
+}
+
+.member-position {
+    font-size: 12px;
+    padding: 0 6px 10px;
+}
+
+/* 일반 위키 표 */
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+.wiki-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+.wiki-table th,
+.wiki-table td {
+    border: 1px solid var(--border);
+    padding: 9px 12px;
+}
+
+.wiki-table th {
+    background: var(--sky-light);
+}
+
+/* 펼치기 및 접기 */
+
+details {
+    border: 1px solid var(--border);
+    margin: 12px 0;
+}
+
+summary {
+    background: var(--sky-light);
+    padding: 10px 15px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.details-content {
+    padding: 16px;
+}
+
+/* 가사 및 음원 */
+
+.lyrics {
+    text-align: center;
+    line-height: 2.2;
+    white-space: pre-wrap;
+    padding: 25px;
+    background: var(--sky-light);
+}
+
+audio {
+    display: block;
+    width: 100%;
+    margin: 20px 0;
+}
+
+/* 하단 */
+
+footer {
+    padding: 25px;
+    text-align: center;
+    font-size: 12px;
+    opacity: 0.75;
+}
+
+.top-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px 14px;
+    background: var(--wiki);
+    border: 0;
+    border-radius: 5px;
+    color: white;
+    z-index: 90;
+}
+
+
+/* 모바일 및 태블릿 */
+
+@media (max-width: 1000px) {
+    .layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .sidebar {
+        display: none;
+    }
+}
+
+@media (max-width: 700px) {
+    html {
+        scroll-padding-top: 130px;
+    }
+
+    .navbar {
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .layout {
+        padding: 0;
+        margin: 10px auto;
+    }
+
+    .document {
+        padding: 16px;
+    }
+
+    .document-title {
+        font-size: 32px;
+    }
+
+    .infobox {
+        float: none;
+        width: 100%;
+        max-width: 420px;
+        margin: 0 auto 25px;
+    }
+
+    .member-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+}
+
+/* 개인 프로필사진 */
+
+.personal-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 280px));
+    justify-content: center;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+/* 유닛 프로필사진 */
+
+.unit-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 450px));
+    justify-content: center;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+/* 프로필사진 공통 디자인 */
+
+.personal-gallery .photo-frame,
+.unit-gallery .photo-frame {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    border: 1px solid var(--sky);
+}
+
+.personal-gallery img,
+.unit-gallery img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* 모바일 화면 대응 */
+
+@media (max-width: 700px) {
+    .personal-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .unit-gallery {
+        grid-template-columns: 1fr;
+    }
+}
